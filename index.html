@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Norita Ranch</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Encabezado de la página -->
+    <header>
+
+        <h1>La Norita Ranch</h1>
+
+        <!-- Menú de navegación -->
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#horarios">Horarios</a>
+            <a href="#recorrido">Recorrido</a>
+            <a href="#avisos">Avisos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Sección principal -->
+        <section id="inicio">
+
+            <h2>Viaja fácil, cómodo y seguro</h2>
+
+            <p>Conoce nuestras opciones de transporte público.</p>
+
+            <a href="#servicios">Conoce nuestros servicios</a>
+
+        </section>
+
+        <!-- Servicios de transporte -->
+        <section id="servicios">
+
+            <h2>Nuestros servicios</h2>
+
+            <p>Ofrecemos diferentes opciones para facilitar tus traslados.</p>
+
+            <div class="contenedor-servicios">
+
+                <div class="tarjeta-servicio">
+                    <h3>Transporte urbano</h3>
+                    <p>Traslados para llegar a tu destino.</p>
+                </div>
+
+                <div class="tarjeta-servicio">
+                    <h3>Rutas de transporte</h3>
+                    <p>Conoce nuestras rutas y opciones de recorrido.</p>
+                </div>
+
+                <div class="tarjeta-servicio">
+                    <h3>Transporte de pasajeros</h3>
+                    <p>Viajes cómodos y seguros para todos los usuarios.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Información de la empresa -->
+        <section id="nosotros">
+
+            <h2>Sobre nosotros</h2>
+
+            <p>
+                Somos un servicio dedicado al transporte público de pasajeros.
+            </p>
+
+            <p>
+                Nuestro objetivo es ofrecer viajes seguros,
+                cómodos y accesibles.
+            </p>
+
+            <p>
+                Trabajamos para facilitar la movilidad de las personas.
+            </p>
+
+        </section>
+
+        <!-- Horarios de servicio -->
+        <section id="horarios">
+
+            <h2>Horarios de servicio</h2>
+
+            <p>Consulta los horarios de llegada del transporte a tu localidad.</p>
+
+            <h3>Lunes a sábado</h3>
+
+            <table>
+
+                <tr>
+                    <th>Ruta 1 - Junior</th>
+                    <th>Ruta 2 - Eloy</th>
+                </tr>
+
+                <tr>
+                    <td>5:00 a. m.</td>
+                    <td>6:00 a. m.</td>
+                </tr>
+
+                <tr>
+                    <td>7:00 a. m.</td>
+                    <td>8:00 a. m.</td>
+                </tr>
+
+                <tr>
+                    <td>9:30 a. m.</td>
+                    <td>10:30 a. m.</td>
+                </tr>
+
+                <tr>
+                    <td>12:00 p. m.</td>
+                    <td>1:00 p. m.</td>
+                </tr>
+
+                <tr>
+                    <td>2:30 p. m.</td>
+                    <td>3:30 p. m.</td>
+                </tr>
+
+                <tr>
+                    <td>5:00 p. m.</td>
+                    <td>6:00 p. m.</td>
+                </tr>
+
+            </table>
+
+            <h3>Domingos: rol semanal de operadores</h3>
+
+            <div id="aviso-domingo">
+
+                <h4>¡Aviso para los pasajeros!</h4>
+
+                <p id="chofer-domingo">
+                    Consulta qué chofer estará trabajando este domingo.
+                </p>
+
+                <p>
+                    El servicio dominical comienza a las 9:00 a. m.
+                    y termina a las 3:00 p. m.
+                </p>
+
+                <p>
+                    Los operadores se alternan cada semana.
+                    La unidad pasa cada dos horas.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Recorrido de las rutas -->
+        <section id="recorrido">
+
+            <h2>Recorrido de las rutas</h2>
+
+            <p>
+                Conoce el recorrido que realizan nuestras dos unidades
+                desde La Norita hasta Querétaro y de regreso.
+            </p>
+
+            <div class="contenedor-rutas">
+
+                <div class="tarjeta-ruta">
+
+                    <h3>Ruta 1</h3>
+
+                    <p><strong>Chofer:</strong> Junior</p>
+
+                    <p><strong>Unidad:</strong> 138</p>
+
+                    <p>Comparte el recorrido con la Ruta 2.</p>
+
+                </div>
+
+                <div class="tarjeta-ruta">
+
+                    <h3>Ruta 2</h3>
+
+                    <p><strong>Chofer:</strong> Eloy</p>
+
+                    <p><strong>Unidad:</strong> 146</p>
+
+                    <p>Comparte el recorrido con la Ruta 1.</p>
+
+                </div>
+
+            </div>
+
+            <div class="mapa-recorrido">
+
+                <h3>Nuestro recorrido</h3>
+
+                <p>
+                    Punto de salida y llegada: La Norita.
+                    Ambas unidades realizan el mismo recorrido
+                    y regresan por el mismo camino.
+                </p>
+
+                <iframe
+                    src="https://www.google.com/maps?q=La%20Norita%2C%20Corregidora%2C%20Queretaro&output=embed"
+                    width="100%"
+                    height="400"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+        </section>
+
+        <!-- Sección de avisos -->
+        <section id="avisos">
+
+            <h2>Avisos importantes</h2>
+
+            <p>
+                Consulta información importante sobre el servicio
+                de transporte y acontecimientos que puedan afectar
+                tus traslados.
+            </p>
+
+            <div class="contenedor-avisos">
+
+                <div class="tarjeta-aviso">
+
+                    <h3>Información del servicio</h3>
+
+                    <p>
+                        En este apartado se publicarán avisos sobre
+                        cambios de horarios, suspensiones y otras
+                        situaciones relacionadas con el transporte.
+                    </p>
+
+                    <span>Información para pasajeros</span>
+
+                </div>
+
+                <div class="tarjeta-aviso">
+
+                    <h3>Avisos de la comunidad</h3>
+
+                    <p>
+                        Aquí podremos compartir información relevante
+                        sobre acontecimientos de nuestra localidad.
+                    </p>
+
+                    <span>Información comunitaria</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Formulario de contacto conectado con PHP -->
+        <section id="contacto">
+
+            <h2>Contáctanos</h2>
+
+            <p>Estamos para atender tus dudas y comentarios.</p>
+
+            <form action="guardar_mensaje.php" method="POST">
+
+                <!-- Campo para el nombre -->
+                <label for="nombre">Nombre:</label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Escribe tu nombre"
+                    maxlength="100"
+                    required
+                >
+
+                <!-- Campo para el correo -->
+                <label for="correo">Correo electrónico:</label>
+
+                <input
+                    type="email"
+                    id="correo"
+                    name="correo"
+                    placeholder="Escribe tu correo"
+                    maxlength="150"
+                    required
+                >
+
+                <!-- Campo para el mensaje -->
+                <label for="mensaje">Mensaje:</label>
+
+                <textarea
+                    id="mensaje"
+                    name="mensaje"
+                    placeholder="Escribe tu mensaje"
+                    maxlength="5000"
+                    required
+                ></textarea>
+
+                <!-- Botón para enviar -->
+                <button type="submit">Enviar mensaje</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+
+        <h3>La Norita Ranch</h3>
+
+        <p>Servicio de transporte público para todos.</p>
+
+        <p>&copy; 2026 La Norita Ranch. Todos los derechos reservados.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
